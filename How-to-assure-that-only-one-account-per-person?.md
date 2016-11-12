@@ -1,5 +1,3 @@
-# How to assure that only one account per person?
-
 *   usr email or telephone No. to register
 
 One can usr email or telephone to register. But need confirm the email or telephone number.
