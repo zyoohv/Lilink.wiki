@@ -1,5 +1,3 @@
-# How to add new friends?
+Through id number.
 
-from id number.
-
-user can apply to change one.
+User can apply to change one.
